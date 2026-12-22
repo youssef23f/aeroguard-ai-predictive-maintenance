@@ -1,0 +1,32 @@
+# Git & IDE
+.git/
+.gitignore
+.vscode/
+.idea/
+
+# Python cache & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# Notebooks, MLflow, reports & extra models
+notebooks/*.ipynb
+notebooks/mlruns/
+notebooks/reports/
+mlruns/
+mlflow.db
+mlflow.db-*
+reports/
+models/
+
+# Keep only raw data needed if required, ignore processed/interim
+data/processed/
+data/interim/
+data/external/
+*.zip
+*.log
